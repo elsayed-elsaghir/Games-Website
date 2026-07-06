@@ -1,0 +1,113 @@
+.fs-sm-1 {
+  font-size: 42px !important;
+}
+.fs-sm-2 {
+  font-size: 32px !important;
+}
+.fs-sm-3 {
+  font-size: 26px !important;
+}
+.fs-sm-4 {
+  font-size: 16px !important;
+}
+.fs-14 {
+  font-size: 14px !important;
+}
+.fs-20 {
+  font-size: 20px !important;
+}
+.fs-sm-5 {
+  font-size: 12px !important;
+}
+.fs-sm-6 {
+  font-size: 11px !important;
+}
+.fs-sm-7 {
+  font-size: 20px !important;
+}
+@media (min-width: 640px) {
+  .fs-md-1 {
+    font-size: 45px !important;
+  }
+  .fs-md-2 {
+    font-size: 36px !important;
+  }
+  .fs-md-3 {
+    font-size: 34px !important;
+  }
+  .fs-md-4 {
+    font-size: 18px !important;
+  }
+
+  .fs-md-5 {
+    font-size: 14px !important;
+  }
+  .fs-md-6 {
+    font-size: 12px !important;
+  }
+}
+@media (min-width: 768px) {
+  .fs-lg-1 {
+    font-size: 48px !important;
+  }
+  .fs-lg-3 {
+    font-size: 48px !important;
+  }
+  .fs-lg-4 {
+    font-size: 20px !important;
+  }
+  .fs-lg-5 {
+    font-size: 18px !important;
+  }
+}
+@media (min-width: 1024px) {
+  .fs-xl-1 {
+    font-size: 60px !important;
+  }
+}
+
+/* padding  */
+.p-sm-8 {
+  padding: 30px;
+}
+.py-sm-7 {
+  padding-top: 56px !important;
+  padding-bottom: 56px !important;
+}
+.py-sm-8 {
+  padding-top: 90px !important;
+  padding-bottom: 90px !important;
+}
+
+@media (min-width: 640px) {
+  .py-md-7 {
+    padding-top: 60px !important;
+    padding-bottom: 60px !important;
+  }
+}
+@media (min-width: 768px) {
+  .py-lg-7 {
+    padding-top: 96px !important;
+    padding-bottom: 96px !important;
+  }
+}
+
+/* margin  */
+
+.mb-sm-7 {
+  margin-bottom: 45px !important;
+}
+.mt-sm-6 {
+  margin-top: 90px;
+}
+@media (min-width: 768px) {
+  .mb-lg-7 {
+    margin-bottom: 64px !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .w-md-auto {
+    width: auto !important;
+  }
+}
